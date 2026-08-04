@@ -48,7 +48,7 @@ export default function Home() {
               <ExternalLink className="w-3.5 h-3.5 opacity-70" />
             </a>
             <p className="text-center text-[11px] text-gray-400 font-medium">
-             Insurer Database not available in demo
+             Features limited in Demo
             </p>
           </div>
 
