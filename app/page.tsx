@@ -30,7 +30,7 @@ export default function Home() {
         {/* Actions */}
         <div className="px-8 space-y-3">
           <a
-            href="https://hospital.zensahq.com.ng"
+            href="https://zensa-hospital-demo.onrender.com/"
             className="flex items-center justify-center gap-2 w-full bg-[#1a237e] hover:bg-[#141b5c] text-white py-3.5 rounded-xl text-sm font-semibold transition-all shadow-md hover:shadow-lg"
           >
             <Hospital className="w-4 h-4" />
@@ -40,7 +40,7 @@ export default function Home() {
 
           <div className="space-y-1.5">
             <a
-              href="https://insurer.zensahq.com.ng"
+              href="https://zensa-insurer-demo.onrender.com/"
               className="flex items-center justify-center gap-2 w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3.5 rounded-xl text-sm font-semibold transition-all shadow-md hover:shadow-lg"
             >
               <ShieldCheck className="w-4 h-4" />
